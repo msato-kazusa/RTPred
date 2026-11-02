@@ -1,0 +1,36 @@
+#CID	Name	IsomericSMILES
+1005	Phosphoenolpyruvate	C=C(C(=O)O)OP(=O)(O)O
+6305	L-Tryptophan	C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N
+6140	L-Phenylalanine	C1=CC=C(C=C1)C[C@@H](C(=O)O)N
+6057	L-Tyrosine	C1=CC(=CC=C1C[C@@H](C(=O)O)N)O
+227	Anthranilate	C1=CC=C(C(=C1)C(=O)O)N
+7339	5-Phospho-alpha-D-ribose 1-diphosphate	C([C@@H]1[C@H]([C@H]([C@H](O1)OP(=O)(O)OP(=O)(O)O)O)O)OP(=O)(O)O
+997	Phenylpyruvate	C1=CC=C(C=C1)CC(=O)C(=O)O
+72	3,4-Dihydroxybenzoate	C1=CC(=C(C=C1C(=O)O)O)O
+12039	Chorismate	C=C(C(=O)O)O[C@@H]1C=C(C=C[C@H]1O)C(=O)O
+1028	Prephenate	C1=CC(C=CC1O)(CC(=O)C(=O)O)C(=O)O
+122357	D-Erythrose 4-phosphate	C([C@H]([C@H](C=O)O)O)OP(=O)(O)O
+6508	Quinate	C1[C@H](C([C@@H](CC1(C(=O)O)O)O)O)O
+172313	D-Fructose 1,6-bisphosphate	C([C@@H]1[C@H]([C@@H](C(O1)(COP(=O)(O)O)O)O)O)OP(=O)(O)O
+439235	L-Aspartate 4-semialdehyde	C(C=O)[C@@H](C(=O)O)N
+798	Indole	C1=CC=C2C(=C1)C=CN2
+8742	Shikimate	C1[C@H]([C@@H]([C@@H](C=C1C(=O)O)O)O)O
+7420	3-Hydroxybenzoate	C1=CC(=CC(=C1)O)C(=O)O
+439319	L-Arogenate	C1=CC(C=CC1O)(C[C@@H](C(=O)O)N)C(=O)O
+439351	3-Dehydroquinate	C1[C@H]([C@@H](C(=O)C[C@]1(C(=O)O)O)O)O
+439394	D-Fructose 1-phosphate	C([C@@H]1[C@H]([C@@H](C(O1)(COP(=O)(O)O)O)O)O)O
+979	3-(4-Hydroxyphenyl)pyruvate	C1=CC(=CC=C1CC(=O)C(=O)O)O
+439463	5-O-(1-Carboxyvinyl)-3-phosphoshikimate	C=C(C(=O)O)O[C@@H]1CC(=C[C@H]([C@H]1O)OP(=O)(O)O)C(=O)O
+446894	1-(2-Carboxyphenylamino)-1-deoxy-D-ribulose 5-phosphate	C1=CC=C(C(=C1)C(=O)O)NCC(=O)[C@@H]([C@@H](COP(=O)(O)O)O)O
+439774	3-Dehydroshikimate	C1[C@H]([C@@H](C(=O)C=C1C(=O)O)O)O
+121947	Shikimate 3-phosphate	C1[C@H]([C@@H]([C@@H](C=C1C(=O)O)OP(=O)(O)O)O)O
+444150	Indoleglycerol phosphate	C1=CC=C2C(=C1)C(=CN2)[C@@H]([C@@H](COP(=O)(O)O)O)O
+440289	N-(5-Phospho-D-ribosyl)anthranilate	C1=CC=C(C(=C1)C(=O)O)N[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O
+160647	2-Dehydro-3-deoxy-D-arabino-heptonate 7-phosphate	C([C@H]([C@@H]([C@@H](COP(=O)(O)O)O)O)O)C(=O)C(=O)O
+25137933	6-Deoxy-5-ketofructose 1-phosphate	CC(=O)[C@H]([C@@H](C(=O)COP(=O)(O)O)O)O
+25137912	2-Amino-3,7-dideoxy-D-threo-hept-6-ulosonic acid	CC(=O)[C@H]([C@@H](C[C@@H](C(=O)O)N)O)O
+2724505	L-Homophenylalanine	C1=CC=C(C=C1)CC[C@@H](C(=O)O)N
+69732	2-Oxo-4-phenylbutyric acid	C1=CC=C(C=C1)CCC(=O)C(=O)O
+11229827	2-Benzylmalic acid	C1=CC=C(C=C1)C[C@@](CC(=O)O)(C(=O)O)O
+22022900	3-Benzylmalic acid	C1=CC=C(C=C1)CC(C(C(=O)O)O)C(=O)O
+53873839	(4R,5R)-4,5-Dihydroxycyclohexa-1(6),2-diene-1-carboxylate	C1=CC(=C[C@H]([C@@H]1O)O)C(=O)O
