@@ -1,0 +1,318 @@
+#CID	Name	IsomericSMILES
+936	Nicotinamide	C1=CC(=CN=C1)C(=O)N
+938	Nicotinic acid	C1=CC(=CN=C1)C(=O)O
+460	Guaiacol	COC1=CC=CC=C1O
+8369	Maltol	CC1=C(C(=O)C=CO1)O
+70269	6-Azathymine	CC1=NNC(=O)NC1=O
+1796510	(R)-Nipecotic acid 	C1C[C@H](CNC1)C(=O)O
+5325923	(+)-Mevalonolactone	C[C@@]1(CCOC(=O)C1)O
+5571	Trigonelline	C[N+]1=CC=CC(=C1)C(=O)O
+8424	Tropine	CN1C2CCC1CC(C2)O
+448301	Stachydrine	C[N+]1(CCC[C@H]1C(=O)O)C
+442649	Myosmine	C1CC(=NC1)C2=CN=CC=C2
+7054	Isatin	C1=CC=C2C(=C1)C(=O)C(=O)N2
+107	Hydrocinnamic acid	C1=CC=C(C=C1)CCC(=O)O
+10364	Carvacrol	CC1=C(C=C(C=C1)C(C)C)O
+1188	Xanthine	C1=NC2=C(N1)C(=O)NC(=O)N2
+7478	p-Anisic acid	COC1=CC=C(C=C1)C(=O)O
+11096	Pseudopelletierine	CN1C2CCCC1CC(=O)C2
+2230	Arecoline	CN1CCC=C(C1)C(=O)OC
+5323926	6-Hydroxytropinone	CN1[C@H]2C[C@H]([C@@H]1CC(=O)C2)O
+1254	Menthol	CC1CCC(C(C1)O)C(C)C
+164643	Betonicine	C[N+]1(C[C@@H](C[C@H]1C(=O)O)O)C
+1150	Tryptamine	C1=CC=C2C(=C1)C(=CN2)CCN
+2181	Anabasine	C1CCNC(C1)C2=CN=CC=C2
+10666	Ricinine	CN1C=CC(=C(C1=O)C#N)OC
+68313	Hordenine	CN(C)CCC1=CC=C(C=C1)O
+9294	Ephedrine	C[C@@H]([C@@H](C1=CC=CC=C1)O)NC
+10726	Tropic acid	C1=CC=C(C=C1)C(CO)C(=O)O
+2214	Apocynin	CC(=O)C1=CC(=C(C=C1)O)OC
+8467	Ethylvanilline	CCOC1=C(C=CC(=C1)C=O)O
+11092	Paeonol	CC(=O)C1=C(C=C(C=C1)OC)O
+10367	2,6-Pyridinedicarboxylic acid	C1=CC(=NC(=C1)C(=O)O)C(=O)O
+667452	(+)-Synephrine	CNC[C@H](C1=CC=C(C=C1)O)O
+64961	Norharman	C1=CC=C2C(=C1)C3=C(N2)C=NC=C3
+4055	Menadione	CC1=CC(=O)C2=CC=CC=C2C1=O
+2227	Arcaine	C(CCN=C(N)N)CN=C(N)N
+442894	Deoxypeganine	C1CC2=NC3=CC=CC=C3CN2C1
+6755	2-Hydroxy-1,4-naphthoquinone	C1=CC=C2C(=C1)C(=CC(=O)C2=O)O
+6890	Gramine	CN(C)CC1=CNC2=CC=CC=C21
+439202	L-Canavanine	C(CON=C(N)N)[C@@H](C(=O)O)N
+854019	Cotinine	CN1[C@@H](CCC1=O)C2=CN=CC=C2
+5281416	Esculetin	C1=CC(=O)OC2=CC(=C(C=C21)O)O
+91588	Salsolinol	C[C@H]1C2=CC(=C(C=C2CCN1)O)O
+3442	Fusaric acid	CCCCC1=CN=C(C=C1)C(=O)O
+689043	Caffeic Acid	C1=CC(=C(C=C1/C=C/C(=O)O)O)O
+2153	Theophylline	CN1C2=C(C(=O)N(C1=O)C)NC=N2
+5429	Theobromine	CN1C=NC2=C1C(=O)NC(=O)N2C
+4991	Pyridostigmine	C[N+]1=CC=CC(=C1)OC(=O)N(C)C
+5281404	Harman	CC1=NC=CC2=C1NC3=CC=CC=C23
+2574	Carcinine	C1=C(NC=N1)CCNC(=O)CCN
+7431	Chelidonic acid	C1=C(OC(=CC1=O)C(=O)O)C(=O)O
+10658	Angelicin	C1=CC2=C(C=CO2)C3=C1C=CC(=O)O3
+442025	Calligonine	C[C@@H]1C2=C(CCN1)C3=CC=CC=C3N2
+77553	3-Acetylcoumarin	CC(=O)C1=CC2=CC=CC=C2OC1=O
+3397945	Hydrastinine	C[N+]1=CC2=CC3=C(C=C2CC1)OCO3
+10235	Cytisinicline	C1[C@H]2CNC[C@@H]1C3=CC=CC(=O)N3C2
+5280460	Scopoletin	COC1=C(C=C2C(=C1)C=CC(=O)O2)O
+37439	(+)-Quinic acid	C1[C@@H](C([C@H](CC1(C(=O)O)O)O)O)O
+4276	Myristicin	COC1=CC(=CC2=C1OCO2)CC=C
+2519	Caffeine	CN1C=NC2=C1C(=O)N(C(=O)N2C)C
+5944	Cantharidin	C[C@@]12[C@H]3CC[C@@H]([C@@]1(C(=O)OC2=O)C)O3
+688084	L-Metanephrine	CNC[C@@H](C1=CC(=C(C=C1)O)OC)O
+10742	Syringic acid	COC1=CC(=CC(=C1O)OC)C(=O)O
+440473	L-Mimosine	C1=CN(C=C(C1=O)O)C[C@@H](C(=O)O)N
+68094	Harmol	CC1=NC=CC2=C1NC1=C2C=CC(O)=C1
+10347	Meconic acid	C1=C(OC(=C(C1=O)O)C(=O)O)C(=O)O
+3565	Harmalol	CC1=NCCC2=C1NC3=C2C=CC(=C3)O
+136620	3-Acetamidocoumarin	CC(=O)NC1=CC2=CC=CC=C2OC1=O
+135432392	2-Hydroxy-3-methoxy-naphtoquinone	COC1=C(C(=O)C2=CC=CC=C2C1=O)O
+5699	Xanthurenic acid	C1=CC2=C(C(=C1)O)NC(=CC2=O)C(=O)O
+5910	Pilocarpine	CC[C@H]1[C@H](COC1=O)CC2=CN=CN2C
+5280953	Harmine	CC1=NC=CC2=C1NC3=C2C=CC(=C3)OC
+10255	Kainic acid	CC(=C)[C@H]1CN[C@@H]([C@H]1CC(=O)O)C(=O)O
+417052	6-Methoxyharmalan	CC1=NCCC2=C1NC3=C2C=C(C=C3)OC
+3564	Harmaline	CC1=NCCC2=C1NC3=C2C=CC(=C3)OC
+4114	Methoxsalen	COC1=C2C(=CC3=C1OC=C3)C=CC(=O)O2
+442872	Securinine	C1CCN2[C@H](C1)[C@]34C[C@H]2C=CC3=CC(=O)O4
+160909	Cotarninium	C[N+]1=CC2=C(C3=C(C=C2CC1)OCO3)OC
+12565	Precocene II	CC1(C=CC2=CC(=C(C=C2O1)OC)OC)C
+3646	Hydrocotarnine	CN1CCC2=CC3=C(C(=C2C1)OC)OCO3
+10659	Apiole	COC1=C2C(=C(C(=C1)CC=C)OC)OCO2
+4456	Neostigmine	CN(C)C(=O)OC1=CC=CC(=C1)[N+](C)(C)C
+445154	Resveratrol	C1=CC(=CC=C1/C=C/C2=CC(=CC(=C2)O)O)O
+6716	Visnagin	CC1=CC(=O)C2=C(O1)C=C3C(=C2OC)C=CO3
+5281565	Kavain	COC1=CC(=O)O[C@H](C1)/C=C/C2=CC=CC=C2
+644020	Sparteine	C1CCN2C[C@@H]3C[C@H]([C@H]2C1)CN4[C@H]3CCCC4
+4977	Proxyphylline	CC(CN1C=NC2=C1C(=O)N(C(=O)N2C)C)O
+3884	Lapachol	CC(=CCC1=C(C2=CC=CC=C2C(=O)C1=O)O)C
+3885	beta-Lapachone	CC1(CCC2=C(O1)C3=CC=CC=C3C(=O)C2=O)C
+854026	Huperzine A	C/C=C/1\[C@@H]2CC3=C([C@]1(CC(=C2)C)N)C=CC(=O)N3
+6175	Cytidine	C1=CN(C(=O)N=C1N)[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O
+10228	Osthol	CC(=CCC1=C(C=CC2=C1OC(=O)C=C2)OC)C
+171548	Biotin	C1[C@H]2[C@@H]([C@@H](S1)CCCCC(=O)O)NC(=O)N2
+5281846	Haplopine	COC1=C2C=COC2=NC3=C1C=CC(=C3OC)O
+221071	Santonin	C[C@H]1[C@@H]2CC[C@]3(C=CC(=O)C(=C3[C@H]2OC1=O)C)C
+167683	Desacetoxymatricarin	C[C@H]1[C@@H]2CCC(=C3[C@@H]([C@H]2OC1=O)C(=CC3=O)C)C
+96364	Olivacine	CC1=C2C=CNC(=C2C=C3C1=NC4=CC=CC=C43)C
+3213	Ellipticine	CC1=C2C=CN=CC2=C(C3=C1NC4=CC=CC=C43)C
+7251185	Parthenolide	C/C/1=C\CC[C@@]2([C@H](O2)[C@@H]3[C@@H](CC1)C(=C)C(=O)O3)C
+91466	Matrine	C1C[C@@H]2[C@H]3CCCN4[C@H]3[C@@H](CCC4)CN2C(=O)C1
+5281607	Chrysin	C1=CC=C(C=C1)C2=CC(=O)C3=C(C=C(C=C3O2)O)O
+10208	Chrysophanic acid	CC1=CC2=C(C(=C1)O)C(=O)C3=C(C2=O)C=CC=C3O
+14987	Lysergol	CN1C[C@@H](C=C2[C@H]1CC3=CNC4=CC=CC2=C34)CO
+166639882	(+)-Pinocoembrin	C1[C@@H](C(=O)C2=C(C=C(C=C2O1)O)O)C3=CC=CC=C3
+638278	Trihydroxychalcone	C1=CC(=CC=C1/C=C/C(=O)C2=C(C=C(C=C2)O)O)O
+10227	Kokusaginine	COC1=C(C=C2C(=C1)C(=C3C=COC3=N2)OC)OC
+6760	Skimmianine	COC1=C(C2=C(C=C1)C(=C3C=COC3=N2)OC)OC
+3828	Khellin	CC1=CC(=O)C2=C(C3=C(C(=C2O1)OC)OC=C3)OC
+10177	Indirubin	C1=CC=C2C(=C1)C(=C(N2)O)C3=NC4=CC=CC=C4C3=O
+6713966	Austricin	C[C@H]1[C@@H]2[C@H](CC(=C3[C@@H]([C@H]2OC1=O)C(=CC3=O)C)C)O
+5375200	(+)-Abscisic acid	CC1=CC(=O)CC(C1(/C=C/C(=C/C(=O)O)/C)O)(C)C
+114850	Oxymatrine	C1C[C@@H]2[C@H]3CCC[N+]4([C@H]3[C@@H](CCC4)CN2C(=O)C1)[O-]
+253602	Anisomycin	CC(=O)O[C@@H]1[C@H](CN[C@@H]1CC2=CC=C(C=C2)OC)O
+1130	Thiamine	CC1=C(SC=[N+]1CC2=CN=C(N=C2N)C)CCO
+72303	Honokiol	C=CCC1=CC(=C(C=C1)O)C2=CC(=C(C=C2)O)CC=C
+60961	Adenosine	C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)N
+6005	Apomorphine	CN1CCC2=C3[C@H]1CC4=C(C3=CC=C2)C(=C(C=C4)O)O
+5280961	Genistein	C1=CC(=CC=C1C2=COC3=CC(=CC(=C3C2=O)O)O)O
+5280443	Apigenin	C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O
+3220	Emodin	CC1=CC2=C(C(=C1)O)C(=O)C3=C(C2=O)C=C(C=C3O)O
+641785	Cardamonin	COC1=CC(=CC(=C1C(=O)/C=C/C2=CC=CC=C2)O)O
+439246	Naringenin	C1[C@H](OC2=CC(=CC(=C2C1=O)O)O)C3=CC=C(C=C3)O
+440936	Arbutin	C1=CC(=CC=C1O)O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O
+93017	Podocarpic acid	C[C@]12CCC[C@]([C@@H]1CCC3=C2C=C(C=C3)O)(C)C(=O)O
+442897	Dubinidine	CC(CO)(C1CC2=C(C3=CC=CC=C3N=C2O1)OC)O
+5282593	Homatropine	CN1[C@@H]2CC[C@H]1CC(C2)OC(=O)C(C3=CC=CC=C3)O
+5983	Physostigmine	C[C@@]12CCN([C@@H]1N(C3=C2C=C(C=C3)OC(=O)NC)C)C
+72512	9-Methoxyellipticine	CC1=C2C=CN=CC2=C(C3=C1NC4=C3C=C(C=C4)OC)C
+353825	Graveoline	CN1C2=CC=CC=C2C(=O)C=C1C3=CC4=C(C=C3)OCO4
+119204	Roemerine	CN1CCC2=CC3=C(C4=C2[C@H]1CC5=CC=CC=C54)OCO3
+6197	Cycloheximide	C[C@H]1C[C@@H](C(=O)[C@@H](C1)[C@@H](CC2CC(=O)NC(=O)C2)O)C
+68827	Artemisinin	C[C@@H]1CC[C@H]2[C@H](C(=O)O[C@H]3[C@@]24[C@H]1CC[C@](O3)(OO4)C)C
+5280442	Acacetin	COC1=CC=C(C=C1)C2=CC(=O)C3=C(C=C(C=C3O2)O)O
+638024	Piperine	C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3
+5280863	Kaempferol	C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O
+5280445	Luteolin	C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O)O
+439503	Salicin	C1=CC=C(C(=C1)CO)O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O
+65752	Rutaecarpine	C1CN2C(=NC3=CC=CC=C3C2=O)C4=C1C5=CC=CC=C5N4
+72378	Lycorine	C1CN2CC3=CC4=C(C=C3[C@H]5[C@H]2C1=C[C@@H]([C@H]5O)O)OCO4
+9651	Galantamine	CN1CC[C@@]23C=C[C@@H](C[C@@H]2OC4=C(C=CC(=C34)C1)OC)O
+154417	Hyoscyamine	CN1[C@@H]2CC[C@H]1CC(C2)OC(=O)[C@H](CO)C3=CC=CC=C3
+637577	(+)-Hyoscyamine	CN1[C@@H]2CC[C@H]1CC(C2)OC(=O)[C@@H](CO)C3=CC=CC=C3
+9064	Cianidanol	C1[C@@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O
+72276	Epicatechin	C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O
+933171	Fillalbin	CN1[C@@H]2CC[C@H]1CC(C2)OC(=O)C3=CC(=C(C=C3)O)OC
+65719	Eseridine	C[C@@]12CCN(O[C@@H]1N(C3=C2C=C(C=C3)OC(=O)NC)C)C
+442292	Picrotoxinin	CC(=C)[C@@H]1[C@@H]2[C@@H]3[C@@]4([C@]([C@H]1C(=O)O2)(C[C@@H]5[C@]4(O5)C(=O)O3)O)C
+6323218	N-Acetyl-alpha-muramic acid	C[C@H](C(=O)O)O[C@@H]1[C@H]([C@H](O[C@@H]([C@H]1O)CO)O)NC(=O)C
+101744	Cinchonidine	C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@@H](C3=CC=NC4=CC=CC=C34)O
+90454	Cinchonine	C=C[C@H]1CN2CC[C@H]1C[C@@H]2[C@H](C3=CC=NC4=CC=CC=C34)O
+71203	Vinburnine	CC[C@@]12CCCN3[C@@H]1C4=C(CC3)C5=CC=CC=C5N4C(=O)C2
+441564	Indican	C1=CC=C2C(=C1)C(=CN2)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O
+5281612	Diosmetin	COC1=C(C=C(C=C1)C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O
+159278	Salidroside	C1=CC(=CC=C1CCO[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)O
+338941	Veprisine	CC1(C=CC2=C(O1)C3=C(C(=C(C=C3)OC)OC)N(C2=O)C)C
+5281855	Ellagic Acid	C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O
+5280343	Quercetin	C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O
+72281	Hesperetin	COC1=C(C=C(C=C1)[C@@H]2CC(=O)C3=C(C=C(C=C3O2)O)O)O
+442514	Haematoxylin	C1C2=CC(=C(C=C2[C@H]3[C@@]1(COC4=C3C=CC(=C4O)O)O)O)O
+4534	Nordihydroguaiaretic acid	CC(CC1=CC(=C(C=C1)O)O)C(C)CC2=CC(=C(C=C2)O)O
+10569	Abietic acid	CC(C)C1=CC2=CC[C@@H]3[C@@]([C@H]2CC1)(CCC[C@@]3(C)C(=O)O)C
+3000322	Scopolamine	CN1[C@@H]2CC(C[C@H]1[C@H]3[C@@H]2O3)OC(=O)[C@H](CO)C4=CC=CC=C4
+442088	Evodiamine	CN1[C@@H]2C3=C(CCN2C(=O)C4=CC=CC=C41)C5=CC=CC=C5N3
+420422	Convolamine	CN1C2CCC1CC(C2)OC(=O)C3=CC(=C(C=C3)OC)OC
+20710	Genatropin	C[N+]1(C2CCC1CC(C2)OC(=O)C(CO)C3=CC=CC=C3)[O-]
+1548943	Capsaicin	CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC
+12303239	(S)-Cimifugin	CC(C)([C@H]1CC2=C(O1)C=C3C(=C2OC)C(=O)C=C(O3)CO)O
+2837663	Foliosidine	CC(C)(C(COC1=CC=CC2=C1N(C(=O)C=C2OC)C)O)O
+398797	Nitrarine	C1C[C@H]2[C@H]3CC[C@@H]([C@H]2NC1)[C@H]4N3CCC5=C4NC6=CC=CC=C56
+21586665	C-Fluorocurarine	C/C=C\1/C[N@@+]2(CC[C@@]34[C@@H]2C[C@@H]1C(=C3NC5=CC=CC=C45)C=O)C
+73114	Sclareol	C[C@]12CCCC(C1CC[C@@]([C@@H]2CC[C@](C)(C=C)O)(C)O)(C)C
+906426	Heliotrine	C[C@H]([C@@](C(C)C)(C(=O)OCC1=CCN2[C@H]1[C@H](CC2)O)O)OC
+12444681	Variolaric acid	CC1=CC(=CC2=C1C(=O)OC3=C(O2)C(=C4C(=C3)COC4=O)O)O
+441594	Hippeastrine	CN1CCC2=C[C@@H]([C@@H]3[C@H]([C@@H]21)C4=CC5=C(C=C4C(=O)O3)OCO5)O
+637858	Piperlongumine	COC1=CC(=CC(=C1OC)OC)/C=C/C(=O)N2CCC=CC2=O
+5281672	Myricetin	C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O
+446541	Mycophenolic acid	CC1=C2COC(=O)C2=C(C(=C1OC)C/C=C(\C)/CCC(=O)O)O
+54690323	Vulpinic acid	COC(=O)/C(=C/1\C(=C(C(=O)O1)C2=CC=CC=C2)O)/C3=CC=CC=C3
+5390854	Gelsemine	CN1C[C@]2([C@@H]3C[C@@H]4[C@]5([C@H]2[C@H]1[C@H]3CO4)C6=CC=CC=C6NC5=O)C=C
+99693	Skimmin	C1=CC(=CC2=C1C=CC(=O)O2)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O
+3034034	Quinine	COC1=CC2=C(C=CN=C2C=C1)[C@H]([C@@H]3C[C@@H]4CCN3C[C@@H]4C=C)O
+441074	Quinidine	COC1=CC2=C(C=CN=C2C=C1)[C@@H]([C@H]3C[C@@H]4CCN3C[C@@H]4C=C)O
+9415	Monocrotaline	C[C@H]1C(=O)O[C@@H]2CCN3[C@@H]2C(=CC3)COC(=O)[C@]([C@]1(C)O)(C)O
+121515	Hydroquinine	CC[C@H]1CN2CC[C@H]1C[C@H]2[C@@H](C3=C4C=C(C=CC4=NC=C3)OC)O
+91503	Dihydroquinidine	CC[C@H]1CN2CC[C@H]1C[C@@H]2[C@H](C3=C4C=C(C=CC4=NC=C3)OC)O
+6100671	Ajmaline	CC[C@H]1[C@@H]2C[C@H]3[C@H]4[C@@]5(C[C@@H]([C@H]2[C@H]5O)N3[C@@H]1O)C6=CC=CC=C6N4C
+10154	Boldine	CN1CCC2=CC(=C(C3=C2[C@@H]1CC4=CC(=C(C=C43)OC)O)OC)O
+66065	Bergenin	COC1=C(C=C2C(=C1O)[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)OC2=O)O
+101253	Melicopicine	CN1C2=CC=CC=C2C(=O)C3=C1C(=C(C(=C3OC)OC)OC)OC
+7091671	Ungerine	CN1CCC2=C[C@@H]([C@@H]3[C@H]([C@@H]21)C4=CC5=C(C=C4C(=O)O3)OCO5)OC
+21770008	Unsevine	CN1CCC2=C[C@@H]([C@@H]3[C@H]([C@@H]21)C4=CC5=C(C=C4[C@H](O3)O)OCO5)OC
+5154	Sanguinarium	C[N+]1=C2C(=C3C=CC4=C(C3=C1)OCO4)C=CC5=CC6=C(C=C52)OCO6
+657309	Ipratropium	CC(C)[N+]1([C@@H]2CC[C@H]1CC(C2)OC(=O)C(CO)C3=CC=CC=C3)C
+5281750	Seneciphylline	C/C=C\1/CC(=C)[C@@](C(=O)OCC2=CCN3[C@H]2[C@@H](CC3)OC1=O)(C)O
+441071	Strychnine	C1CN2CC3=CCO[C@H]4CC(=O)N5[C@H]6[C@H]4[C@H]3C[C@H]2[C@@]61C7=CC=CC=C75
+54676038	Dicumarol	C1=CC=C2C(=C1)C(=C(C(=O)O2)CC3=C(C4=CC=CC=C4OC3=O)O)O
+2353	Berberine	COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC
+5458190	Catharanthine	CCC1=C[C@H]2C[C@]3([C@@H]1N(C2)CCC4=C3NC5=CC=CC=C45)C(=O)OC
+24148538	Vindolinine	C[C@@H]1[C@]23C[C@H]([C@@]14[C@@]5([C@H]2N(CC5)CC=C3)C6=CC=CC=C6N4)C(=O)OC
+20485	Tabersonine	CC[C@]12CC(=C3[C@@]4([C@H]1N(CC4)CC=C2)C5=CC=CC=C5N3)C(=O)OC
+101616	Lobeline	CN1[C@@H](CCC[C@@H]1CC(=O)C2=CC=CC=C2)C[C@@H](C3=CC=CC=C3)O
+21171	(S)-Canadine	COC1=C(C2=C(C[C@H]3C4=CC5=C(C=C4CCN3C2)OCO5)C=C1)OC
+4680	Papaverine	COC1=C(C=C(C=C1)CC2=NC=CC3=CC(=C(C=C32)OC)OC)OC
+442646	Lobelanidine	CN1[C@H](CCC[C@H]1C[C@@H](C2=CC=CC=C2)O)C[C@H](C3=CC=CC=C3)O
+5281417	Esculin	C1=CC(=O)OC2=CC(=C(C=C21)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O
+72131	Yohimbic Acid	C1C[C@@H]([C@@H]([C@@H]2[C@@H]1CN3CCC4=C([C@@H]3C2)NC5=CC=CC=C45)C(=O)O)O
+2236	Aristolochic acid	COC1=CC=CC2=C3C(=C(C=C21)[N+](=O)[O-])C(=CC4=C3OCO4)C(=O)O
+10143	Isocorydine	CN1CCC2=CC(=C(C3=C2[C@@H]1CC4=C3C(=C(C=C4)OC)O)OC)OC
+551434	Kurchine	CC1C2CCC3C2(CCC4C3CC=C5C4(CCC(C5)NC)C)CN1C
+453131	Trimethylcolchicinic acid	COC1=C(C(=C2C(=C1)CC[C@@H](C3=CC(=O)C(=CC=C32)O)N)OC)OC
+442614	(+)-Usnic acid	CC1=C(C(=C2C(=C1O)[C@]3(C(=CC(=C(C3=O)C(=O)C)O)O2)C)C(=O)C)O
+6466	Gibberellic acid	C[C@@]12[C@H](C=C[C@@]3([C@@H]1[C@@H]([C@]45[C@H]3CC[C@](C4)(C(=C)C5)O)C(=O)O)OC2=O)O
+5392245	Calycanthine	CN1CC[C@@]23[C@@H]4NC5=CC=CC=C5[C@@]2([C@@H]1NC6=CC=CC=C36)CCN4C
+20345	Kinetin riboside	C1=COC(=C1)CNC2=C3C(=NC=N2)N(C=N3)[C@H]4[C@@H]([C@@H]([C@H](O4)CO)O)O
+73416	Evoxine	CC(C)(C(COC1=C(C2=C(C=C1)C(=C3C=COC3=N2)OC)OC)O)O
+24360	Camptothecin	CC[C@@]1(C2=C(COC1=O)C(=O)N3CC4=CC5=CC=CC=C5N=C4C3=C2)O
+73393	Strychnine N-oxide	C1C[N+]2(CC3=CCO[C@H]4CC(=O)N5[C@H]6[C@H]4[C@H]3C[C@H]2[C@@]61C7=CC=CC=C75)[O-]
+5318517	Andrographolide	C[C@@]12CC[C@H]([C@@]([C@H]1CCC(=C)[C@H]2C/C=C/3\[C@@H](COC3=O)O)(C)CO)O
+443955	Vinpocetine	CC[C@@]12CCCN3[C@@H]1C4=C(CC3)C5=CC=CC=C5N4C(=C2)C(=O)OCC
+5281743	Retrorsine	C/C=C\1/C[C@H]([C@@](C(=O)OCC2=CCN3[C@H]2[C@@H](CC3)OC1=O)(CO)O)C
+11066	Oxyberberine	COC1=C(C2=C(C=C1)C=C3C4=CC5=C(C=C4CCN3C2=O)OCO5)OC
+441975	Ajmalicine	C[C@H]1[C@H]2CN3CCC4=C([C@@H]3C[C@@H]2C(=CO1)C(=O)OC)NC5=CC=CC=C45
+19009	Palmatine	COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC(=C(C=C4CC3)OC)OC)OC
+1794427	Chlorogenic Acid	C1[C@H]([C@H]([C@@H](C[C@@]1(C(=O)O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O
+643606	Rauwolscine	COC(=O)[C@@H]1[C@H](CC[C@H]2[C@@H]1C[C@H]3C4=C(CCN3C2)C5=CC=CC=C5N4)O
+92766	Corynanthine	COC(=O)[C@@H]1[C@H](CC[C@@H]2[C@@H]1C[C@H]3C4=C(CCN3C2)C5=CC=CC=C5N4)O
+15376	Vincamine	CC[C@@]12CCCN3[C@@H]1C4=C(CC3)C5=CC=CC=C5N4[C@](C2)(C(=O)OC)O
+8969	Yohimbine	COC(=O)[C@H]1[C@H](CC[C@@H]2[C@@H]1C[C@H]3C4=C(CCN3C2)C5=CC=CC=C5N4)O
+969488	D-Tetrahydropalmatine	COC1=C(C2=C(C[C@@H]3C4=CC(=C(C=C4CCN3C2)OC)OC)C=C1)OC
+441082	Conessine	C[C@H]1[C@H]2CC[C@@H]3[C@@]2(CC[C@H]4[C@H]3CC=C5[C@@]4(CC[C@@H](C5)N(C)C)C)CN1C
+442506	Bakankoside	C=C[C@@H]1[C@@H]2CCNC(=O)C2=CO[C@H]1O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O
+73397	(S)-Laudanosine	CN1CCC2=CC(=C(C=C2[C@@H]1CC3=CC(=C(C=C3)OC)OC)OC)OC
+7314	Lactobionic acid	C([C@@H]1[C@@H]([C@@H]([C@H]([C@@H](O1)O[C@H]([C@@H](CO)O)[C@@H]([C@H](C(=O)O)O)O)O)O)O)O
+17749282	Napelline	CCN1C[C@@]2(CC[C@@H]([C@@]34[C@@H]2C[C@@H]([C@H]31)[C@]56[C@H]4C[C@@H]([C@H](C5)C(=C)[C@H]6O)O)O)C
+23307	Coralyne	CC1=C2C=C(C(=CC2=CC3=[N+]1C=CC4=CC(=C(C=C43)OC)OC)OC)OC
+10237	Bicuculline	CN1CCC2=CC3=C(C=C2[C@H]1[C@H]4C5=C(C6=C(C=C5)OCO6)C(=O)O4)OCO3
+969516	Curcumin	COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O
+101277303	Strychnospermine	C[C@@H]1[C@@H]2CN3CCC45[C@@H]3C[C@@H]2[C@H]([C@@H]4N(C6=C5C=CC(=C6)OC)C(=O)C)CO1
+72616	Cryptopine	CN1CCC2=CC(=C(C=C2C(=O)CC3=C(C1)C4=C(C=C3)OCO4)OC)OC
+68066	Atranorin	CC1=CC(=C(C(=C1C(=O)OC2=C(C(=C(C(=C2)C)C(=O)OC)O)C)O)C=O)O
+4369270	Digitoxigenin	C[C@]12CC[C@@H](C[C@H]1CC[C@@H]3[C@@H]2CC[C@]4([C@@]3(CC[C@@H]4C5=CC(=O)OC5)O)C)O
+493570	Riboflavin	CC1=CC2=C(C=C1C)N(C3=NC(=O)NC(=O)C3=N2)C[C@@H]([C@@H]([C@@H](CO)O)O)O
+441742	Carmicheline	CCN1C[C@@]2(CC[C@@H]([C@@]34[C@@H]2C[C@@H](C31)[C@]5(C[C@@H]([C@H]6C[C@@H]4[C@@H]5[C@H]6O)OC)O)O)C
+197835	Hydrastine	CN1CCC2=CC3=C(C=C2[C@@H]1[C@@H]4C5=C(C(=C(C=C5)OC)OC)C(=O)O4)OCO3
+73467	Verbenalin	C[C@H]1CC(=O)[C@H]2[C@@H]1[C@@H](OC=C2C(=O)OC)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O
+5281718	Piceid	C1=CC(=CC=C1/C=C/C2=CC(=CC(=C2)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O
+15478	Digoxigenin	C[C@]12CC[C@@H](C[C@H]1CC[C@@H]3[C@@H]2C[C@H]([C@]4([C@@]3(CC[C@@H]4C5=CC(=O)OC5)O)C)O)O
+6758	Rotenone	CC(=C)[C@H]1CC2=C(O1)C=CC3=C2O[C@@H]4COC5=CC(=C(C=C5[C@@H]4C3=O)OC)OC
+442021	Brucine	COC1=C(C=C2C(=C1)[C@]34CCN5[C@H]3C[C@@H]6[C@@H]7[C@@H]4N2C(=O)C[C@@H]7OCC=C6C5)OC
+5280793	Ergocalciferol	C[C@H](/C=C/[C@H](C)C(C)C)[C@H]1CC[C@@H]\2[C@@]1(CCC/C2=C\C=C/3\C[C@H](CCC3=C)O)C
+444679	Ergosterol	C[C@H](/C=C/[C@H](C)C(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3C2=CC=C4[C@@]3(CC[C@@H](C4)O)C)C
+6167	Colchicine	CC(=O)N[C@H]1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)OC)OC)OC)OC
+65747	Reserpic acid	CO[C@H]1[C@@H](C[C@@H]2CN3CCC4=C([C@H]3C[C@@H]2[C@@H]1C(=O)O)NC5=C4C=CC(=C5)OC)O
+6185	Strophanthidin	C[C@]12CC[C@H]3[C@H]([C@]1(CC[C@@H]2C4=CC(=O)OC4)O)CC[C@]5([C@@]3(CC[C@@H](C5)O)C=O)O
+170973	Roseoflavine	CC1=CC2=C(C=C1N(C)C)N(C3=NC(=O)NC(=O)C3=N2)CC(C(C(CO)O)O)O
+9909368	Ginkgolide A	C[C@@H]1C(=O)O[C@@H]2[C@]1([C@@]34C(=O)O[C@H]5[C@]3(C2)[C@@]6([C@@H](C5)C(C)(C)C)[C@H](C(=O)O[C@H]6O4)O)O
+275196	Noscapine	CN1CCC2=CC3=C(C(=C2[C@@H]1[C@@H]4C5=C(C(=C(C=C5)OC)OC)C(=O)O4)OC)OCO3
+442985	Solasodine	C[C@@H]1CC[C@@]2([C@H]([C@H]3[C@@H](O2)C[C@@H]4[C@@]3(CC[C@H]5[C@H]4CC=C6[C@@]5(CC[C@@H](C6)O)C)C)C)NC1
+10607	Podofilox	COC1=CC(=CC(=C1OC)OC)[C@H]2[C@@H]3[C@H](COC3=O)[C@H](C4=CC5=C(C=C24)OCO5)O
+99474	Diosgenin	C[C@@H]1CC[C@@]2([C@H]([C@H]3[C@@H](O2)C[C@@H]4[C@@]3(CC[C@H]5[C@H]4CC=C6[C@@]5(CC[C@@H](C6)O)C)C)C)OC1
+222284	Beta-Sitosterol	CC[C@H](CC[C@@H](C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C)C(C)C
+107971	Daidzin	C1=CC(=CC=C1C2=COC3=C(C2=O)C=CC(=C3)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O
+12305761	Aloin A	C1=CC2=C(C(=C1)O)C(=O)C3=C([C@H]2[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)C=C(C=C3O)CO
+10098	Jervine	C[C@H]1C[C@@H]2[C@H]([C@H]([C@]3(O2)CC[C@H]4[C@@H]5CC=C6C[C@H](CC[C@@]6([C@H]5C(=O)C4=C3C)C)O)C)NC1
+442977	Imperialine	C[C@H]1CC[C@H]2[C@@]([C@@H]3CC[C@@H]4[C@H]([C@@H]3CN2C1)C[C@H]5[C@H]4CC(=O)[C@@H]6[C@@]5(CC[C@@H](C6)O)C)(C)O
+14985	Alpha-Tocopherol	CC1=C(C2=C(CC[C@@](O2)(C)CCC[C@H](C)CCC[C@H](C)CCCC(C)C)C(=C1O)C)C
+5281377	Genistin	C1=CC(=CC=C1C2=COC3=CC(=CC(=C3C2=O)O)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O
+5280441	Vitexin	C1=CC(=CC=C1C2=CC(=O)C3=C(O2)C(=C(C=C3O)O)[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O
+6072	Phlorizin	C1=CC(=CC=C1CCC(=O)C2=C(C=C(C=C2O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O)O
+72326	Betulin	CC(=C)[C@@H]1CC[C@]2([C@H]1[C@H]3CC[C@@H]4[C@]5(CC[C@@H](C([C@@H]5CC[C@]4([C@@]3(CC2)C)C)(C)C)O)C)CO
+5282367	Menatetrenone	CC1=C(C(=O)C2=CC=CC=C2C1=O)C/C=C(\C)/CC/C=C(\C)/CC/C=C(\C)/CCC=C(C)C
+8564	Narceine	CN(C)CCC1=CC2=C(C(=C1CC(=O)C3=C(C(=C(C=C3)OC)OC)C(=O)O)OC)OCO2
+64982	Baicalin	C1=CC=C(C=C1)C2=CC(=O)C3=C(C(=C(C=C3O2)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)C(=O)O)O)O)O)O)O
+187808	Glycitin	COC1=C(C=C2C(=C1)C(=O)C(=CO2)C3=CC=C(C=C3)O)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O
+441720	Condelphine	CCN1C[C@@]2(CC[C@@H]([C@@]34[C@@H]2C[C@@H](C31)[C@]5(C[C@@H]([C@H]6C[C@@H]4[C@@H]5[C@H]6OC(=O)C)OC)O)O)COC
+119258	Astilbin	C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@@H]2[C@H](OC3=CC(=CC(=C3C2=O)O)O)C4=CC(=C(C=C4)O)O)O)O)O
+64945	Ursolic Acid	C[C@@H]1CC[C@@]2(CC[C@@]3(C(=CC[C@H]4[C@]3(CC[C@@H]5[C@@]4(CC[C@@H](C5(C)C)O)C)C)[C@@H]2[C@H]1C)C)C(=O)O
+64971	Betulinic Acid	CC(=C)[C@@H]1CC[C@]2([C@H]1[C@H]3CC[C@@H]4[C@]5(CC[C@@H](C([C@@H]5CC[C@]4([C@@]3(CC2)C)C)(C)C)O)C)C(=O)O
+34751	Amygdalin	C1=CC=C(C=C1)C(C#N)O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O)O
+10140	Glycocholic acid	C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)O)C
+441727	Delsoline	CCN1C[C@@]2(CC[C@@H]([C@@]34[C@@H]2[C@@H]([C@@](C31)([C@]5(C[C@@H]([C@H]6C[C@@H]4[C@@H]5[C@H]6OC)OC)O)O)OC)O)COC
+10114	Enoxolone	C[C@]12CC[C@](C[C@H]1C3=CC(=O)[C@@H]4[C@]5(CC[C@@H](C([C@@H]5CC[C@]4([C@@]3(CC2)C)C)(C)C)O)C)(C)C(=O)O
+439530	Puromycin	CN(C)C1=NC=NC2=C1N=CN2[C@H]3[C@@H]([C@@H]([C@H](O3)CO)NC(=O)[C@H](CC4=CC=C(C=C4)OC)N)O
+441724	Delcorine	CCN1C[C@@]2(CC[C@@H]([C@@]34[C@@H]2[C@@H]([C@@]5(C31)[C@]6(C[C@@H]([C@H]7C[C@@H]4[C@@H]6[C@H]7OC)OC)OCO5)O)OC)COC
+10219	Emetine	CC[C@H]1CN2CCC3=CC(=C(C=C3[C@@H]2C[C@@H]1C[C@@H]4C5=CC(=C(C=C5CCN4)OC)OC)OC)OC
+5281542	Harpagoside	C[C@@]1(C[C@H]([C@]2([C@@H]1[C@@H](OC=C2)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O)OC(=O)/C=C/C4=CC=CC=C4
+441728	Deltaline	CCN1C[C@@]2(CC[C@@H]([C@@]34[C@@H]2[C@@H]([C@@]5(C31)[C@]6(C[C@@H]([C@H]7C[C@@]4([C@@H]6[C@H]7OC)O)OC)OCO5)OC(=O)C)OC)C
+24720973	Cynarin	C1[C@@H]([C@H]([C@H](C[C@@]1(C(=O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)OC(=O)/C=C\C3=CC(=C(C=C3)O)O)O)O
+3503	Gossypol	CC1=CC2=C(C(=C(C(=C2C(C)C)O)O)C=O)C(=C1C3=C(C4=C(C=C3C)C(=C(C(=C4C=O)O)O)C(C)C)O)O
+5281544	Oleuropein	C/C=C/1\[C@@H](C(=CO[C@H]1O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)C(=O)OC)CC(=O)OCCC3=CC(=C(C=C3)O)O
+13396916	4,2,4'-Tribenzyloxy-6'-hydroxychalcone 	C1=CC=C(C=C1)COC2=CC=C(C=C2)/C=C/C(=O)C3=C(C=C(C=C3OCC4=CC=CC=C4)OCC5=CC=CC=C5)O
+92763	Colchicoside	CC(=O)N[C@H]1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)OC)OC)OC)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O
+72393	Butirosin	C1[C@@H]([C@H]([C@@H]([C@H]([C@@H]1NC(=O)[C@@H](CCN)O)O)O[C@@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O)O[C@@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CN)O)O)N)N
+9915886	Thiocolchicoside	CC(=O)N[C@H]1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)SC)OC)OC)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O
+442428	Naringin	C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@@H]2[C@H]([C@@H]([C@H](O[C@H]2OC3=CC(=C4C(=O)C[C@H](OC4=C3)C5=CC=C(C=C5)O)O)CO)O)O)O)O)O
+8223	Ergotamine	C[C@@]1(C(=O)N2[C@H](C(=O)N3CCC[C@H]3[C@@]2(O1)O)CC4=CC=CC=C4)NC(=O)[C@H]5CN([C@@H]6CC7=CNC8=CC=CC(=C78)C6=C5)C
+439501	Ouabain	C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@H]2C[C@H]([C@@]3([C@@H]4[C@@H](CC[C@@]3(C2)O)[C@]5(CC[C@@H]([C@]5(C[C@H]4O)C)C6=CC(=O)OC6)O)CO)O)O)O)O
+36462	Etoposide	C[C@@H]1OC[C@@H]2[C@@H](O1)[C@@H]([C@H]([C@@H](O2)O[C@H]3[C@H]4COC(=O)[C@@H]4[C@@H](C5=CC6=C(C=C35)OCO6)C7=CC(=C(C(=C7)OC)O)OC)O)O
+5380394	Veratrine	C/C=C(/C)\C(=O)O[C@H]1CC[C@]2([C@H]3[C@@]1(O[C@@]24C[C@]5([C@@H]6CN7C[C@H](CC[C@H]7[C@@]([C@]6([C@H](C[C@]5([C@@H]4CC3)O)O)O)(C)O)C)O)O)C
+275182	Berbamine	CN1CCC2=CC(=C3C=C2[C@@H]1CC4=CC=C(C=C4)OC5=C(C=CC(=C5)C[C@@H]6C7=C(O3)C(=C(C=C7CCN6C)OC)OC)O)OC
+5770	Reserpine	CO[C@H]1[C@@H](C[C@@H]2CN3CCC4=C([C@H]3C[C@@H]2[C@@H]1C(=O)OC)NC5=C4C=CC(=C5)OC)OC(=O)C6=CC(=C(C(=C6)OC)OC)OC
+6000	Tubocurarine	CN1CCC2=CC(=C3C=C2[C@@H]1CC4=CC=C(C=C4)OC5=C6[C@@H](CC7=CC(=C(C=C7)O)O3)[N+](CCC6=CC(=C5O)OC)(C)C)OC
+5280805	Rutin	C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=C(OC4=CC(=CC(=C4C3=O)O)O)C5=CC(=C(C=C5)O)O)O)O)O)O)O)O
+10621	Hesperidin	C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=CC(=C4C(=O)C[C@H](OC4=C3)C5=CC(=C(C=C5)OC)O)O)O)O)O)O)O)O
+107715	Dihydroergocristine	CC(C)[C@@]1(C(=O)N2[C@H](C(=O)N3CCC[C@H]3[C@@]2(O1)O)CC4=CC=CC=C4)NC(=O)[C@@H]5C[C@H]6[C@@H](CC7=CNC8=CC=CC6=C78)N(C5)C
+73078	Tetrandrine	CN1CCC2=CC(=C3C=C2[C@@H]1CC4=CC=C(C=C4)OC5=C(C=CC(=C5)C[C@H]6C7=C(O3)C(=C(C=C7CCN6C)OC)OC)OC)OC
+245005	Aconitine	CCN1C[C@@]2([C@@H](C[C@@H]([C@@]34[C@@H]2[C@H]([C@@H](C31)[C@@]5([C@@H]6[C@H]4C[C@@]([C@@H]6OC(=O)C7=CC=CC=C7)([C@H]([C@@H]5O)OC)O)OC(=O)C)OC)OC)O)COC
+31101	Bromocriptine	CC(C)C[C@H]1C(=O)N2CCC[C@H]2[C@]3(N1C(=O)[C@](O3)(C(C)C)NC(=O)[C@H]4CN([C@@H]5CC6=C(NC7=CC=CC(=C67)C5=C4)Br)C)O
+6769	Syrosingopine	CCOC(=O)OC1=C(C=C(C=C1OC)C(=O)O[C@@H]2C[C@@H]3CN4CCC5=C([C@H]4C[C@@H]3[C@@H]([C@H]2OC)C(=O)OC)NC6=C5C=CC(=C6)OC)OC
+441145	Monensin	CC[C@]1(CC[C@@H](O1)[C@@]2(CC[C@@]3(O2)C[C@@H]([C@H]([C@H](O3)[C@@H](C)[C@H]([C@H](C)C(=O)O)OC)C)O)C)[C@H]4[C@H](C[C@@H](O4)[C@@H]5[C@H](C[C@H]([C@@](O5)(CO)O)C)C)C
+12560	Erythromycin	CC[C@@H]1[C@@]([C@@H]([C@H](C(=O)[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)O[C@H]2C[C@@]([C@H]([C@@H](O2)C)O)(C)OC)C)O[C@H]3[C@@H]([C@H](C[C@H](O3)C)N(C)C)O)(C)O)C)C)O)(C)O
+91540	Gitoxin	C[C@@H]1[C@H]([C@H](C[C@@H](O1)O[C@@H]2[C@H](O[C@H](C[C@@H]2O)O[C@@H]3[C@H](O[C@H](C[C@@H]3O)O[C@H]4CC[C@]5([C@@H](C4)CC[C@@H]6[C@@H]5CC[C@]7([C@@]6(C[C@@H]([C@@H]7C8=CC(=O)OC8)O)O)C)C)C)C)O)O
+8931	Protoveratrine A	CC[C@@H](C)C(=O)O[C@H]1[C@@H]([C@H]2[C@@H](CN3C[C@H](CC[C@H]3[C@@]2(C)O)C)[C@H]4[C@@]1([C@@H]5[C@@H]([C@@H]([C@H]6[C@]7([C@]5(C4)O[C@@]6([C@H](CC7)OC(=O)[C@](C)(CC)O)O)C)OC(=O)C)OC(=O)C)O)O
+442089	Stevioside	C[C@@]12CCC[C@@]([C@H]1CC[C@]34[C@H]2CC[C@](C3)(C(=C)C4)O[C@H]5[C@@H]([C@H]([C@@H]([C@H](O5)CO)O)O)O[C@H]6[C@@H]([C@H]([C@@H]([C@H](O6)CO)O)O)O)(C)C(=O)O[C@H]7[C@@H]([C@H]([C@@H]([C@H](O7)CO)O)O)O
+14982	Glycyrrhizin	C[C@]12CC[C@](C[C@H]1C3=CC(=O)[C@@H]4[C@]5(CC[C@@H](C([C@@H]5CC[C@]4([C@@]3(CC2)C)C)(C)C)O[C@@H]6[C@@H]([C@H]([C@@H]([C@H](O6)C(=O)O)O)O)O[C@H]7[C@@H]([C@H]([C@@H]([C@H](O7)C(=O)O)O)O)O)C)(C)C(=O)O
+11954171	Asiaticoside	C[C@@H]1CC[C@@]2(CC[C@@]3(C(=CC[C@H]4[C@]3(CC[C@@H]5[C@@]4(C[C@H]([C@@H]([C@@]5(C)CO)O)O)C)C)[C@@H]2[C@H]1C)C)C(=O)O[C@H]6[C@@H]([C@H]([C@@H]([C@H](O6)CO[C@H]7[C@@H]([C@H]([C@@H]([C@H](O7)CO)O[C@H]8[C@@H]([C@@H]([C@H]([C@@H](O8)C)O)O)O)O)O)O)O)O
+28523	Tomatine	C[C@H]1CC[C@]2([C@H]([C@H]3[C@@H](O2)C[C@@H]4[C@@]3(CC[C@H]5[C@H]4CC[C@@H]6[C@@]5(CC[C@@H](C6)O[C@H]7[C@@H]([C@H]([C@H]([C@H](O7)CO)O[C@H]8[C@@H]([C@H]([C@@H]([C@H](O8)CO)O)O[C@H]9[C@@H]([C@H]([C@@H](CO9)O)O)O)O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)O)O)C)C)C)NC1
+0	10-Methoxy-o-demethyltsilanine	[C@@]123[C@]4(N(c5c1cc(cc5)OC)C(C(OC[C@@]4([C@@]1(\C(\CN([C@]2(C1)[H])CC3)=C\C)[H])[H])O)=O)[H]
