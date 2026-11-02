@@ -1,0 +1,3 @@
+Edit initial.xyz by Avogadro
+
+python3 XTB_Manual_Inpput_GFN2_OPT_FREQ_ESP_VOMEGA_ALPB.py [Compound Directory]
