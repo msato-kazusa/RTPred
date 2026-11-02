@@ -1,0 +1,23 @@
+name: RTPred_Dist
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - ase
+  - cmaes
+  - natsort
+  - openmpi
+  - optuna
+  - pip
+  - plotly
+  - psutil
+  - python=3.13
+  - pytorch=2.8.0
+  - rdkit
+  - scikit-learn=1.9.0
+  - torch-nl
+  - tqdm
+  - xgboost
+  - xtb
+  - pip:
+      - torch-geometric
