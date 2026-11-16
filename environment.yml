@@ -1,4 +1,4 @@
-name: RTPred_Dist
+name: RTPred
 channels:
   - conda-forge
   - defaults
@@ -6,6 +6,7 @@ dependencies:
   - ase
   - cmaes
   - natsort
+  - openbabel
   - openmpi
   - optuna
   - pip
