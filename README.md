@@ -7,8 +7,6 @@ Download this repository and create the conda environment with the following com
 conda env create -f environment.yml
 ```
 
-!!! Openbabel Installation
-
 ---
 
 ### Data Preparation
