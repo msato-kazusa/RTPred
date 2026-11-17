@@ -2,10 +2,12 @@
 
 ### Environment Setup
 Install [Miniconda](https://continuumio-docs.readthedocs-hosted.com/miniconda/install/) and ensure the `conda` command is available in your PATH.  
-Clone this repository and create the conda environment with the following command:
+Download this repository and create the conda environment with the following command:
 ```bash
 conda env create -f environment.yml
 ```
+
+!!! Openbabel Installation
 
 ---
 
