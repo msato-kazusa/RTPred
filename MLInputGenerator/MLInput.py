@@ -242,7 +242,7 @@ if __name__ == '__main__':
         samples.append(features)
 
     samplesDf = pd.DataFrame(samples)
-    samplesDf.to_csv(f'{datasetName}_Inference_Input.csv', index=False)
+    samplesDf.to_csv(f'{datasetName}_ML_Input.csv', index=False)
 
 
 
