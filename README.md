@@ -1,5 +1,11 @@
 ## RTPred
 
+### Verified Operating Systems
+
+- **Linux**: Ubuntu 26.04 LTS
+- **macOS**: Tahoe 26.6.2
+- **Windows**: 11 (Ubuntu 26.04 LTS on Windows Subsystem for Linux)
+
 ### Environment Setup
 Install [Miniconda](https://continuumio-docs.readthedocs-hosted.com/miniconda/install/) and ensure the `conda` command is available in your PATH.  
 Download this repository and create the conda environment with the following command:
