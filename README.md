@@ -5,6 +5,7 @@
 - **Linux**: Ubuntu 26.04 LTS
 - **macOS**: Tahoe 26.6.2
 - **Windows**: 11 (Ubuntu 26.04 LTS on Windows Subsystem for Linux)
+![macOS](https://shields.io)
 
 ### Environment Setup
 Install [Miniconda](https://continuumio-docs.readthedocs-hosted.com/miniconda/install/) and ensure the `conda` command is available in your PATH.  
