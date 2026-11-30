@@ -19,6 +19,6 @@ dependencies:
   - torch-nl
   - tqdm
   - xgboost
-  - xtb
+  - xtb=6.7.1
   - pip:
       - torch-geometric
