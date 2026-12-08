@@ -1,3 +1,6 @@
+Generate smiles and xyz file
+python3 XTB_MMFF_GFN2.py [SMILES File]
+
 Edit initial.xyz by Avogadro
 
-python3 XTB_Manual_Inpput_GFN2_OPT_FREQ_ESP_VOMEGA_ALPB.py [Compound Directory]
+python3 XTB_Manual_Run.py [Compound Directory]
